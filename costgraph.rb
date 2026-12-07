@@ -5,11 +5,11 @@
 class Costgraph < Formula
   desc "Command line companion for CostGraph"
   homepage "https://costgraph.baselinehq.cloud/"
-  version "0.11.0"
+  version "0.12.0"
 
   on_macos do
-    url "https://setup.costgraph.ai/costgraph-cli/0.11.0/costgraph-cli_darwin_all.tar.gz"
-    sha256 "dae3706e1fa2517cb101dafb03f1fb05e7ea10e277c0291cfd6e3ff673f0d201"
+    url "https://setup.costgraph.ai/costgraph-cli/0.12.0/costgraph-cli_darwin_all.tar.gz"
+    sha256 "eddc81c2bd88e083a8ff1668457685555c0bada51e6fdc45267432c22e0f2599"
 
     define_method(:install) do
       bin.install "costgraph"
@@ -18,15 +18,15 @@ class Costgraph < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://setup.costgraph.ai/costgraph-cli/0.11.0/costgraph-cli_linux_amd64.tar.gz"
-      sha256 "a4e9281545fb2ec4c31f1fc74e41fd2d2343c8c3246e19813fe183bf8f98111c"
+      url "https://setup.costgraph.ai/costgraph-cli/0.12.0/costgraph-cli_linux_amd64.tar.gz"
+      sha256 "2bf2dd8e007e827c11e79ab76ddfd4a2f29306b58b5d1f4809ab14c824632043"
       define_method(:install) do
         bin.install "costgraph"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://setup.costgraph.ai/costgraph-cli/0.11.0/costgraph-cli_linux_arm64.tar.gz"
-      sha256 "6731c07a1ab8a571a84b00765936231260aa32d317b22a9fbb450e573f1570e5"
+      url "https://setup.costgraph.ai/costgraph-cli/0.12.0/costgraph-cli_linux_arm64.tar.gz"
+      sha256 "3be01e99616e9c92d61a9466619606625f6f69100b4bd8b685948d4784737a8a"
       define_method(:install) do
         bin.install "costgraph"
       end
