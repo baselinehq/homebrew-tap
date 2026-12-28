@@ -5,20 +5,20 @@
 class CostgraphAgent < Formula
   desc "VM agent for Costgraph"
   homepage "https://costgraph.baselinehq.cloud/"
-  version "1.15.1"
+  version "1.16.0"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://costgraph-agent-releases.s3.us-east-1.amazonaws.com/v1.15.1/costgraph-agent_darwin_amd64.tar.gz"
-    sha256 "3c18f16529f889356174743c57cfd5294b89e6047ed3d075437bda01f7c127b9"
+    url "https://costgraph-agent-releases.s3.us-east-1.amazonaws.com/v1.16.0/costgraph-agent_darwin_amd64.tar.gz"
+    sha256 "fe6f2e7d44ef81fbf09d75027ad1d2402a6b623a97018a52a9d4f60839f6f1de"
 
     define_method(:install) do
       bin.install "costgraph-agent"
     end
   end
   if Hardware::CPU.arm?
-    url "https://costgraph-agent-releases.s3.us-east-1.amazonaws.com/v1.15.1/costgraph-agent_darwin_arm64.tar.gz"
-    sha256 "efdf317da2de574f0529799e25d5313fe9272cce1fb6f2dfc7a844e73a090d28"
+    url "https://costgraph-agent-releases.s3.us-east-1.amazonaws.com/v1.16.0/costgraph-agent_darwin_arm64.tar.gz"
+    sha256 "ea6b1a36155afac3181d7a40d9724ab4c729cc6ad898efaf44980ebb7de9a2d1"
 
     define_method(:install) do
       bin.install "costgraph-agent"
